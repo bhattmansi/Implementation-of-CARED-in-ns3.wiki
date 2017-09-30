@@ -10,6 +10,6 @@
 * Consulted course instructor about the project. 
 
 ### Week 2 (September 24 - 30, 2017)
-* Reading CARED paper amd jotting down parameters used.
+* Reading CARED paper and jotting down parameters used.
 * Reading basic RED-queue-disc ns-3 code.
 * Consulted problems with Course Instructor.
