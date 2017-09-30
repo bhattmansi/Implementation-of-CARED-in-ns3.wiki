@@ -1,4 +1,4 @@
-# This is a wiki for Assignment #FP1 in CS822
+# This is the wiki page for Assignment #GP1 in CS822
 
 ## Weekly Progress
 
@@ -8,3 +8,8 @@
 * Installed mercurial on local machine and gone through basics of ns-3.
 * Uploaded ns-3 source code on GitHub repository.
 * Consulted course instructor about the project. 
+
+### Week 2 (September 24 - 30, 2017)
+* Reading CARED paper.
+* Reading basic RED-queue-disc NS3 code.
+* Consulted problems with Course Instructor.
