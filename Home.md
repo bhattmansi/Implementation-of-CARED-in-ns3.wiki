@@ -11,5 +11,5 @@
 
 ### Week 2 (September 24 - 30, 2017)
 * Reading CARED paper.
-* Reading basic RED-queue-disc NS3 code.
+* Reading basic RED-queue-disc ns-3 code.
 * Consulted problems with Course Instructor.
