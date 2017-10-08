@@ -13,3 +13,7 @@
 * Reading CARED paper and jotting down parameters used.
 * Reading basic RED-queue-disc ns-3 code.
 * Consulted problems with Course Instructor.
+
+### Week 3 (October 1 - 7, 2017)
+* Pushed initial header and cc file for CARED.
+* Started studying various parameters required for CARED.
