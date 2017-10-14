@@ -17,3 +17,6 @@
 ### Week 3 (October 1 - 7, 2017)
 * Pushed initial header and cc file for CARED.
 * Started studying various parameters required for CARED.
+
+### Week 4 (October 8 - 14, 2017)
+* modified cc file.
