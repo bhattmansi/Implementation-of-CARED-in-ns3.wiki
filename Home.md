@@ -20,3 +20,7 @@
 
 ### Week 4 (October 8 - 14, 2017)
 * modified cc file.
+
+### Week 5 (October 15 - 21, 2017)
+* Resolved issues arose by the TA.
+* modified cc file for CARED.
