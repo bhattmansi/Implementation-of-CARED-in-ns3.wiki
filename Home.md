@@ -22,5 +22,12 @@
 * Modified cc file.
 
 ### Week 5 (October 15 - 21, 2017)
-* Resolved issues arose by the TA.
+* Resolved issues arose by the TAs.
 * Modified cc file for CARED.
+
+### Week 6 (October 22 - 28, 2017)
+* Added new example for CARED.
+
+### Week 7 (October 29 - November 4, 2017)
+* Added new test-suite.
+* Course Instructor evaluated Implementation and some modifications are done accordingly.
