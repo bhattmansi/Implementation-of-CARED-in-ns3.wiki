@@ -31,3 +31,15 @@
 ### Week 7 (October 29 - November 4, 2017)
 * Added new test-suite.
 * Course Instructor evaluated Implementation and some modifications are done accordingly.
+
+## Summary
+
+### List of files modified:
+* ` src/traffic-control/model/red-queue-disc.cc `
+* ` src/traffic-control/model/red-queue-disc.h `
+* `src/traffic-control/test/adaptive-red-queue-disc-test-suite.cc`
+* `src/traffic-control/examples/wscript`
+* `src/traffic-control/doc/red.rst`
+
+### List of files newly added:
+* `src/traffic-control/examples/adaptive-red-variants.cc`
