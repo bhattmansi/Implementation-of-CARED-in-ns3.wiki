@@ -38,8 +38,8 @@
 * ` src/traffic-control/model/red-queue-disc.cc `
 * ` src/traffic-control/model/red-queue-disc.h `
 * `src/traffic-control/test/adaptive-red-queue-disc-test-suite.cc`
-* `src/traffic-control/examples/wscript`
+* `examples/traffic-control/wscript`
 * `src/traffic-control/doc/red.rst`
 
 ### List of files newly added:
-* `src/traffic-control/examples/adaptive-red-variants.cc`
+* `examples/traffic-conttrol/adaptive-red-variants.cc`
