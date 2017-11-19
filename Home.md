@@ -1,4 +1,4 @@
-# This is the wiki page for Assignment #GP1 in CS822
+# This is the wiki for Assignment #GP1 in CS822
 
 ## Weekly Progress
 
